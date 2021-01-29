@@ -1,10 +1,5 @@
-Welcome to the developer portfolio wiki!
+# Welcome to the developer portfolio wiki!
 
-
-<p align="center">  
-  <img src="images/banner.gif" align="center" />  
-</p>  
-  
 <h1 align="center">Developer Portfolio ⚡️ </h1>   
 <h3 align="center"> A clean, beautiful, responsive and 100% customizable portfolio <br /> template for Software Developers! </h3>  
   
